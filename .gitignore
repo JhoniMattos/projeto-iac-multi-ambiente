@@ -1,0 +1,11 @@
+# Arquivos locais do Terraform
+*.tfstate
+*.tfstate.*
+
+# Variáveis sensíveis
+*.tfvars
+
+**/.terraform/*
+
+# Planos salvos (contém informações sensíveis)
+*.pem
